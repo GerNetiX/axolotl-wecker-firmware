@@ -1,0 +1,8 @@
+# The saved-WiFi DHCP path uses the basis feedback logger on sys_evt.
+# On this S3/ESP-IDF 5.5 target the default 2304 bytes overflowed after DHCP.
+# Size only this product's event stack without changing the basis runtime.
+CONFIG_ESP_SYSTEM_EVENT_TASK_STACK_SIZE=8192
+
+# GPIO43/44 are wired to the radar. Use the native USB port for the console.
+CONFIG_ESP_CONSOLE_USB_SERIAL_JTAG=y
+CONFIG_ESP_CONSOLE_SECONDARY_NONE=y

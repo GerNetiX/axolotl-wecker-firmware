@@ -1,0 +1,11 @@
+.DS_Store
+__pycache__/
+.venv/
+.pio/
+managed_components/
+sdkconfig.es3c28p
+sdkconfig.es3c28p.old
+build/
+dist/
+artifacts/
+licenses/dependencies/

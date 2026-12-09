@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "chip": "esp32s3",
+  "flash_mb": 16,
+  "board": "ES3C28P N16R8",
+  "channels": {
+    "stable": {
+      "version": "1.0.0",
+      "board_tested": false,
+      "factory_image": "firmware/stable/factory.bin",
+      "files": [
+        {
+          "path": "firmware/stable/bootloader.bin",
+          "size": 20944,
+          "sha256": "69f59004e3ca09716d1b78fb9f20a9f0eee76e5d02a85b2c0a91390520dbb66a"
+        },
+        {
+          "path": "firmware/stable/partitions.bin",
+          "size": 3072,
+          "sha256": "bee9eca459cc08fe5c5a25c7e4c329725dcf66099d3d5c9a18b8d53a19af04af"
+        },
+        {
+          "path": "firmware/stable/ota_data_initial.bin",
+          "size": 8192,
+          "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f"
+        },
+        {
+          "path": "firmware/stable/firmware.bin",
+          "size": 1695936,
+          "sha256": "90dec72fdb0659f69c971601995f62f1e97ad8c3bfc958e1e41c3790e279ecc7"
+        },
+        {
+          "path": "firmware/stable/factory.bin",
+          "size": 1827008,
+          "sha256": "b2fa18316e3d07ec61d9e4e6588531b92e983d8618ca52266b62e64feb762ecc"
+        }
+      ]
+    }
+  }
+}
